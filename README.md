@@ -1,6 +1,6 @@
-<a href="https://romanostd.github.io"><img src="header.png" alt="Romano Stedile. .NET, Angular and AI agents" width="100%"></a>
+<a href="https://romanostd.github.io"><img src="header.jpg" alt="AI speeds it up. I own the code." width="100%"></a>
 
-Senior full stack engineer and squad leader in Curitiba, Brazil. I make complicated business systems simple to use: ERP, CRM, BIM and web applications, with **.NET** and **Angular**.
+Senior full stack engineer and squad leader. I build ERP, CRM and web applications with **.NET** and **Angular**, and I implemented development with AI agents in my team: skills, harness and MCP servers.
 
 <p>
   <a href="https://romanostd.github.io"><img src="https://img.shields.io/badge/Portfolio-0b2233?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
@@ -10,14 +10,22 @@ Senior full stack engineer and squad leader in Curitiba, Brazil. I make complica
 
 ## Projects
 
+<a href="https://romanostd.github.io/orbita/"><img src="https://raw.githubusercontent.com/romanostd/romanostd.github.io/main/public/projects/orbita.webp" alt="Órbita home screen" width="100%"></a>
+
+**[Órbita](https://github.com/romanostd/orbita)**: one app to look after diet, money, tasks and workouts. [Open the demo](https://romanostd.github.io/orbita/), it starts with sample data.
+
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/romanostd/orbita"><img src="https://raw.githubusercontent.com/romanostd/romanostd.github.io/main/public/cases/orbita.svg" alt="Órbita"></a><br><b><a href="https://github.com/romanostd/orbita">Órbita</a></b> (<a href="https://romanostd.github.io/orbita/">demo</a>)<br>Diet, money, tasks and workouts in one place. JavaScript with no dependencies.</td>
-    <td width="50%"><a href="https://github.com/romanostd/mouts-backend-challenge"><img src="https://raw.githubusercontent.com/romanostd/romanostd.github.io/main/public/cases/sales.svg" alt="Sales API"></a><br><b><a href="https://github.com/romanostd/mouts-backend-challenge">Sales API</a></b><br>Discount rules in the domain. .NET 8, DDD, EF Core, PostgreSQL.</td>
+    <td width="72"><a href="https://github.com/romanostd/mouts-backend-challenge"><img src="https://raw.githubusercontent.com/romanostd/romanostd.github.io/main/public/projects/sales.svg" width="56" alt=""></a></td>
+    <td><b><a href="https://github.com/romanostd/mouts-backend-challenge">Sales API</a></b><br>Records sales and applies the right discount for the quantity.<br><sub>.NET 8, C#, DDD, EF Core, PostgreSQL, Docker</sub></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/romanostd/TerminatorSuplements"><img src="https://raw.githubusercontent.com/romanostd/romanostd.github.io/main/public/cases/store.svg" alt="Terminator Supplements"></a><br><b><a href="https://github.com/romanostd/TerminatorSuplements">Terminator Supplements</a></b><br>Full stack demo store. Angular, Cypress, Docker, AWS.</td>
-    <td><a href="https://github.com/romanostd/mobi7-dev-challenge"><img src="https://raw.githubusercontent.com/romanostd/romanostd.github.io/main/public/cases/vehicles.svg" alt="Vehicle time at points of interest"></a><br><b><a href="https://github.com/romanostd/mobi7-dev-challenge">Vehicle time at points of interest</a></b><br>How long each vehicle stayed at each place. Angular, RxJS.</td>
+    <td width="72"><a href="https://github.com/romanostd/TerminatorSuplements"><img src="https://raw.githubusercontent.com/romanostd/romanostd.github.io/main/public/projects/store.svg" width="56" alt=""></a></td>
+    <td><b><a href="https://github.com/romanostd/TerminatorSuplements">Terminator Supplements</a></b><br>Online supplement store, from the shelf to the cart.<br><sub>Angular, Cypress, Docker, GitHub Actions, AWS</sub></td>
+  </tr>
+  <tr>
+    <td width="72"><a href="https://github.com/romanostd/mobi7-dev-challenge"><img src="https://raw.githubusercontent.com/romanostd/romanostd.github.io/main/public/projects/vehicles.svg" width="56" alt=""></a></td>
+    <td><b><a href="https://github.com/romanostd/mobi7-dev-challenge">Vehicle time at points of interest</a></b><br>How long each vehicle in a fleet stayed at each place.<br><sub>Angular, RxJS, SCSS</sub></td>
   </tr>
 </table>
 
